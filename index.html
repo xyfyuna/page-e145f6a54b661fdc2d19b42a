@@ -1,0 +1,351 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wink｜网络工具与服务说明</title><meta name="description" content="Wink 是一份把话说清楚的网络工具服务说明：从订阅套餐、使用步骤到客户端的取舍，都以专栏作者的耐心逐条讲明。"><meta name="keywords" content="Wink,网络工具,订阅套餐,使用说明,常见问题,客户端"><meta name="robots" content="index,follow"><link rel="canonical" href="https://p-5fb5e367fa.wlcfs.cn/"><meta property="og:type" content="website"><meta property="og:title" content="Wink｜网络工具与服务说明"><meta property="og:description" content="Wink 是一份把话说清楚的网络工具服务说明：从订阅套餐、使用步骤到客户端的取舍，都以专栏作者的耐心逐条讲明。"><meta property="og:url" content="https://p-5fb5e367fa.wlcfs.cn/"><meta property="og:site_name" content="Wink"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://p-5fb5e367fa.wlcfs.cn/", "name": "Wink｜网络工具与服务说明", "description": "Wink 是一份把话说清楚的网络工具服务说明：从订阅套餐、使用步骤到客户端的取舍，都以专栏作者的耐心逐条讲明。", "inLanguage": "zh-CN"}</script><meta name="publisher-task" content="e145f6a54b661fdc2d19b42a:76f4660cf857ca7730f3d6dc1b233fc8af6aa74733846a1937fcd3fd02d45d24:a8463998c5c128c1c520"></head><body id="top"><style>
+:root{--wine:#6d1f2e;--wine-deep:#4a1420;--ivory:#f6f1e7;--ivory-2:#efe7d8;--ink:#2b2220;--ink-soft:#5c4d49;--line:#d8cbb8;--accent:#b8863b}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:"Songti SC","Noto Serif CJK SC",Georgia,"Times New Roman",serif;line-height:1.78;padding-bottom:86px}
+a{color:var(--wine);text-decoration:none;border-bottom:1px solid rgba(109,31,46,.35)}
+a:hover{background:rgba(109,31,46,.07)}
+h1,h2,h3{font-family:"Songti SC","Noto Serif CJK SC",Georgia,serif;font-weight:600;letter-spacing:.01em}
+p{margin:0 0 1em}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+
+/* 首屏：纵向时间线引入 */
+.hero{background:var(--wine);color:var(--ivory);padding:72px 0 64px;border-bottom:6px solid var(--wine-deep)}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:40px}
+.kicker{font-size:.78rem;letter-spacing:.34em;text-transform:uppercase;color:#e3c9a0;margin:0 0 14px;font-family:"Helvetica Neue",Arial,sans-serif}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.04;margin:0 0 22px;color:#fffaf0}
+.hero h1 span{display:block;font-size:.36em;letter-spacing:.12em;color:#e3c9a0;margin-top:18px;font-weight:400}
+.hero-lead{font-size:1.06rem;max-width:52ch;color:#f0e3d2}
+.timeline{list-style:none;margin:0;padding:0 0 0 26px;border-left:1px solid rgba(246,241,231,.32)}
+.timeline li{position:relative;padding:0 0 26px 0}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-32px;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--ivory);box-shadow:0 0 0 4px rgba(246,241,231,.16)}
+.timeline .t-index{font-family:"Helvetica Neue",Arial,sans-serif;font-size:.74rem;letter-spacing:.2em;color:#e3c9a0;display:block;margin-bottom:2px}
+.timeline .t-title{font-size:1.02rem;color:#fffaf0}
+.timeline .t-desc{font-size:.9rem;color:#e0d0bd;margin:.15em 0 0}
+
+/* 通用区块 */
+section{padding:64px 0}
+.section-head{display:flex;align-items:baseline;gap:18px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:36px;flex-wrap:wrap}
+.section-head h2{font-size:clamp(1.5rem,3.4vw,2.1rem);margin:0;color:var(--wine-deep)}
+.section-head .num{font-family:"Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.22em;color:var(--accent)}
+.section-head .note{margin-left:auto;font-size:.85rem;color:var(--ink-soft)}
+
+/* 左侧色条卡片 */
+.card{background:#fffdf8;border:1px solid var(--line);border-left:5px solid var(--wine);padding:24px 26px;margin-bottom:20px}
+.card h3{margin:0 0 8px;font-size:1.12rem;color:var(--wine-deep)}
+.card p:last-child{margin-bottom:0}
+.card .meta{font-family:"Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.14em;color:var(--accent);display:block;margin-bottom:6px}
+
+.steps{counter-reset:step}
+.step{background:#fffdf8;border:1px solid var(--line);border-left:5px solid var(--accent);padding:22px 26px;margin-bottom:18px;counter-increment:step}
+.step h3{margin:0 0 8px;font-size:1.08rem;color:var(--wine-deep)}
+.step h3::before{content:counter(step,decimal-leading-zero);font-family:"Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.16em;color:var(--accent);margin-right:12px;vertical-align:.1em}
+.step p:last-child{margin-bottom:0}
+
+/* 套餐阶梯 */
+.plans{display:grid;gap:22px}
+.plan{background:#fffdf8;border:1px solid var(--line);border-left:5px solid var(--wine);padding:26px 28px;position:relative}
+.plan:nth-child(2){margin-left:0;border-left-color:var(--wine-deep);box-shadow:0 10px 26px rgba(74,20,32,.09)}
+.plan:nth-child(3){margin-left:0}
+@media(min-width:820px){
+  .plans{grid-template-columns:1fr}
+  .plan:nth-child(2){margin-left:34px}
+  .plan:nth-child(3){margin-left:68px}
+}
+.plan .tag{display:inline-block;font-family:"Helvetica Neue",Arial,sans-serif;font-size:.72rem;letter-spacing:.18em;color:var(--ivory);background:var(--wine);padding:3px 10px;margin-bottom:12px}
+.plan h3{margin:0 0 4px;font-size:1.34rem;color:var(--wine-deep)}
+.plan .price{font-size:1.62rem;color:var(--wine);margin:6px 0 2px;font-variant-numeric:tabular-nums}
+.plan .price small{font-size:.62em;color:var(--ink-soft);font-weight:400;margin-left:6px}
+.plan .annual{font-size:.9rem;color:var(--ink-soft);margin:0 0 16px}
+.plan ul{margin:0;padding:0;list-style:none}
+.plan ul li{padding:9px 0;border-top:1px dashed var(--line);font-size:.96rem}
+.plan ul li:first-child{border-top:none}
+
+/* FAQ 分组 */
+.faq-group{background:#fffdf8;border:1px solid var(--line);border-left:5px solid var(--wine);padding:6px 26px 14px;margin-bottom:22px}
+.faq-group h3{font-size:1.02rem;color:var(--wine-deep);letter-spacing:.06em;margin:20px 0 4px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.faq-item{padding:16px 0;border-bottom:1px dashed var(--line)}
+.faq-item:last-child{border-bottom:none}
+.faq-item h4{margin:0 0 6px;font-size:1rem;color:var(--ink);font-weight:600}
+.faq-item p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+.clients p{max-width:64ch;color:var(--ink-soft)}
+.client-row{display:grid;gap:16px;margin-top:8px}
+@media(min-width:700px){.client-row{grid-template-columns:1fr 1fr}}
+.client{background:#fffdf8;border:1px solid var(--line);border-left:5px solid var(--accent);padding:20px 22px}
+.client h3{margin:0 0 6px;font-size:1.02rem;color:var(--wine-deep)}
+.client p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+.about{background:var(--ivory-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about .wrap{max-width:760px}
+.about p{color:var(--ink-soft)}
+
+/* 底部固定文字导航 */
+.docknav{position:fixed;left:0;right:0;bottom:0;background:var(--wine-deep);border-top:1px solid #3a0f19;z-index:50}
+.docknav ul{max-width:1000px;margin:0 auto;padding:0 12px;list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px}
+.docknav a{display:block;color:#eddcc8;font-family:"Helvetica Neue",Arial,sans-serif;font-size:.82rem;letter-spacing:.1em;padding:15px 2px;border-bottom:none}
+.docknav a:hover,.docknav a:focus{color:#fff;background:transparent;border-bottom:1px solid var(--accent)}
+
+footer{padding:52px 0 64px;font-size:.88rem;color:var(--ink-soft)}
+footer strong{color:var(--wine-deep)}
+</style><header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Wink · 服务说明</p>
+      <h1>Wink<span>把自己的边界讲清楚</span></h1>
+      <p class="hero-lead">这篇文章不打算用形容词堆出速度感。它按时间顺序展开：你先要知道 Wink 是什么，再了解它如何计费，然后决定要不要把它放进日常。信息按阅读顺序排开，读到哪里，判断就在哪里发生。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <span class="t-index">序 · 00</span>
+        <span class="t-title">先看待办与不做的事</span>
+        <p class="t-desc">Wink 是一套订阅制的网络工具服务说明。我们不在这里承诺节点数量、带宽峰值或官方身份，只把已经确定的套餐、步骤与限制写下来。</p>
+      </li>
+      <li>
+        <span class="t-index">一 · 01</span>
+        <span class="t-title">明确你手上的设备</span>
+        <p class="t-desc">先数清同时要连的设备。三台、五台、二十台，是三个完全不同的使用场景，套餐之间的差别往往就卡在这里。</p>
+      </li>
+      <li>
+        <span class="t-index">二 · 02</span>
+        <span class="t-title">按用量选档位</span>
+        <p class="t-desc">每月流量是把事情量化的一根尺。轻度阅读、日常通勤、团队协作，都能落在具体的数字上。</p>
+      </li>
+      <li>
+        <span class="t-index">三 · 03</span>
+        <span class="t-title">读一遍 FAQ 再动手</span>
+        <p class="t-desc">支付、设备、退订这类问题，答案写在页面下方，不在客服的第一句回复里。</p>
+      </li>
+    </ol>
+  </div>
+</header>
+
+<main>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="num">01</span>
+        <h2>Wink 适合什么样的人</h2>
+        <span class="note">判断放在前面</span>
+      </div>
+      <div class="card">
+        <span class="meta">阅读顺序 · 先看这一条</span>
+        <h3>它服务的不是"所有人"</h3>
+        <p>Wink 适合这样一类使用者：手里有几台设备需要同时在线，对每月流量消耗有大致概念，愿意花五分钟读一遍说明再决定。它不适合期待"插上就快"的人，也不适合把网络工具当作解决一切网络问题的万能方案的人。</p>
+        <p>这里没有隐藏参数。套餐里写的流量、设备数、支持方式，就是你在页面上能看到的全部内容。任何页面上没写的指标，我们不作为卖点，也不想让你自己猜。</p>
+      </div>
+      <div class="card">
+        <span class="meta">阅读顺序 · 再看这一条</span>
+        <h3>价格是透明的，能力是有限的</h3>
+        <p>三档订阅的价格与权益都在下方完整列出，没有"联系客服获取报价"的环节。同时，Wink 不宣称自建全部线路，也不宣称拥有任何特定地区的官方资质。你付的钱买的是订阅期内的服务使用权，不是资产，也不是身份。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="howto">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="num">02</span>
+        <h2>从零开始的使用顺序</h2>
+        <span class="note">按步骤做，别跳</span>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>列出你的设备清单</h3>
+          <p>手机、平板、笔记本、家里的台式机，逐个数一遍，再想想是不是会和家人共用。同时在线设备的数量上限，是套餐之间最容易被忽略的差别，也是用着用着突然发现"连不上"的常见原因。</p>
+        </article>
+        <article class="step">
+          <h3>估算一个月的流量消耗</h3>
+          <p>看视频、下载文件、语音会议，这三类行为最吃流量。如果你每月的主要用途是文字阅读和网页浏览，基础版的额度通常够用；如果包含长时间高清视频或大文件传输，就要往上一档看。</p>
+        </article>
+        <article class="step">
+          <h3>选择月付或年付</h3>
+          <p>年付的价格更低，但意味着更长的承诺期。第一次接触时，先用一个月验证自己的实际使用节奏，再决定是否转为年付，是更稳妥的做法。两类付款方式都能在套餐区看到具体金额。</p>
+        </article>
+        <article class="step">
+          <h3>安装并配置客户端</h3>
+          <p>根据你使用的系统选择对应客户端，导入订阅信息，然后逐台设备确认连通。配置过程中如遇问题，先查下方 FAQ 的"使用与配置"分组，再联系支持渠道。</p>
+        </article>
+        <article class="step">
+          <h3>观察一到两周再做决定</h3>
+          <p>刚开通的几天往往不代表长期表现。用一到两周记录实际流量与设备数的真实使用情况，再判断当前档位是否正好合适，而不是凭第一印象快速升级或退订。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="num">03</span>
+        <h2>三档订阅，阶梯式排列</h2>
+        <span class="note">价格与权益逐条列出</span>
+      </div>
+      <div class="plans">
+
+        <article class="plan">
+          <span class="tag">第一阶</span>
+          <h3>基础版</h3>
+          <p class="price">¥15<small>／月</small></p>
+          <p class="annual">按年付仅需 ¥150／年</p>
+          <ul>
+            <li>每月 100GB 极速流量</li>
+            <li>支持 3 台设备同时在线</li>
+            <li>解锁基础流媒体</li>
+            <li>普通线路节点池</li>
+          </ul>
+        </article>
+
+        <article class="plan">
+          <span class="tag">第二阶 · 多数人停在这里</span>
+          <h3>旗舰版</h3>
+          <p class="price">¥35<small>／月</small></p>
+          <p class="annual">按年付仅需 ¥350／年</p>
+          <ul>
+            <li>每月 300GB 极速流量</li>
+            <li>支持 5 台设备同时在线</li>
+            <li>全节点原生流媒体解锁</li>
+            <li>IPLC 专线游戏加速优化</li>
+            <li>7x24 优先工单支持</li>
+          </ul>
+        </article>
+
+        <article class="plan">
+          <span class="tag">第三阶</span>
+          <h3>团队版</h3>
+          <p class="price">¥85<small>／月</small></p>
+          <p class="annual">按年付仅需 ¥850／年</p>
+          <ul>
+            <li>每月 1000GB 极速流量</li>
+            <li>支持 20 台设备同时在线</li>
+            <li>VIP 专属高带宽节点</li>
+            <li>支持企业定制路由</li>
+            <li>专属客户经理服务</li>
+          </ul>
+        </article>
+
+      </div>
+      <p>以上为本页展示的全部订阅档位与权益，没有未列出的隐藏加购项。价格若有调整，以购买时页面显示为准。购买入口与支付渠道不在本页提供，请以你实际收到的订阅通知为准。</p>
+    </div>
+  </section>
+
+  <section id="clients" class="clients">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="num">04</span>
+        <h2>客户端：装在哪台设备上</h2>
+        <span class="note">按系统选择</span>
+      </div>
+      <p>Wink 不自行开发客户端，也不在本页提供下载地址。下面的说明按操作系统分类，帮助你在配置前把方向想清楚。具体可安装的软件以你系统实际可获取的版本为准，本页不构成任何下载链接或兼容性承诺。</p>
+      <div class="client-row">
+        <div class="client">
+          <h3>桌面系统</h3>
+          <p>Windows 与 macOS 上通常使用系统常规的安装方式，导入订阅信息后即可开始使用。安装前请确认系统版本仍在维护期内，避免因系统过旧导致配置无法生效。</p>
+        </div>
+        <div class="client">
+          <h3>移动设备</h3>
+          <p>iOS 与 Android 设备需要注意同时在线设备数是否已达上限。移动端常见的配置失误是重复导入同一订阅，导致计数被占用。遇到异常先检查设备列表。</p>
+        </div>
+        <div class="client">
+          <h3>路由器与团队环境</h3>
+          <p>团队版提到支持企业定制路由，适合把多台设备统一接入的场景。这部分需要与专属客户经理沟通具体配置方式，本页不提供路由配置文件或步骤。</p>
+        </div>
+        <div class="client">
+          <h3>客户端选择的原则</h3>
+          <p>优先选择仍在维护、来源清晰的软件。不要在来路不明的页面输入订阅信息。如果你不确定某个客户端是否可用，先联系支持确认，再安装。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="num">05</span>
+        <h2>常见问题，按主题分组</h2>
+        <span class="note">先查再问</span>
+      </div>
+
+      <div class="faq-group">
+        <h3>关于订阅与计费</h3>
+        <div class="faq-item">
+          <h4>月付和年付有什么区别？</h4>
+          <p>两者提供的权益相同，差别在付款周期与总价。月付灵活，可随时停止续订；年付总额更低，但需要一次性支付全年费用。三档套餐的年付价格分别是 ¥150、¥350、¥850。</p>
+        </div>
+        <div class="faq-item">
+          <h4>流量用完了会怎样？</h4>
+          <p>每月额度是套餐的一部分。用完之后的具体处理方式，请以你订阅时收到的服务说明为准，本页不额外承诺自动续量或降速策略，避免与实际情况不符。</p>
+        </div>
+        <div class="faq-item">
+          <h4>可以中途更换套餐吗？</h4>
+          <p>套餐之间的切换涉及计费周期与差额计算，具体规则不在本页给出统一答案。建议在续订日前后处理，并向支持渠道确认你当前账户的结算状态。</p>
+        </div>
+      </div>
+
+      <div class="faq-group">
+        <h3>关于设备与配置</h3>
+        <div class="faq-item">
+          <h4>同时在线设备数是怎么计算的？</h4>
+          <p>按同一时间处于连接状态的设备数计算。基础版 3 台，旗舰版 5 台，团队版 20 台。关闭某一台设备的连接后，该名额即被释放。</p>
+        </div>
+        <div class="faq-item">
+          <h4>同一账号可以在多台设备上登录吗？</h4>
+          <p>可以在不超过套餐设备上限的范围内登录使用。超出上限时，新设备的连接可能会失败，此时先检查是否有闲置设备仍在保持连接。</p>
+        </div>
+        <div class="faq-item">
+          <h4>配置失败时先检查什么？</h4>
+          <p>按顺序检查：订阅信息是否完整导入、设备数是否已达上限、系统版本是否过旧。这三项覆盖了大多数初次配置的问题。仍未解决时，通过支持渠道说明具体现象。</p>
+        </div>
+      </div>
+
+      <div class="faq-group">
+        <h3>关于支持与服务边界</h3>
+        <div class="faq-item">
+          <h4>问题反馈多久会有回应？</h4>
+          <p>旗舰版包含 7x24 优先工单支持，团队版配有专属客户经理。基础版的支持方式与响应时间，请以订阅时确认的信息为准，本页不作额外的时间承诺。</p>
+        </div>
+        <div class="faq-item">
+          <h4>Wink 是否提供退款？</h4>
+          <p>本页不承诺任何形式的退款政策。如果你在购买前需要确认这项信息，请在付款前向支持渠道询问你所在订阅的具体条款。</p>
+        </div>
+        <div class="faq-item">
+          <h4>本页的信息是否等同于官方承诺？</h4>
+          <p>本页用于说明套餐结构与使用顺序，包含的价格与权益按页面展示内容写入。涉及资质、线路来源或性能指标的问题，本页不提供结论，也不代表官方身份声明。</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="notes" class="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="num">06</span>
+        <h2>写在最后的几句</h2>
+      </div>
+      <p>网络工具的价值不在于宣传语有多响亮，而在于你能否在购买前把它的边界看清楚。Wink 把套餐、步骤、设备与问题都摆在同一个页面上，是想让决定发生在前，困扰发生在后。</p>
+      <p>如果你读完仍然拿不准该选哪一档，回到第二步，重新数一遍设备，再估一次流量。这两个数字几乎总能替你做出选择。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Wink</strong> · 订阅制网络工具服务说明。本页所列价格与权益以页面展示内容为准，未列出的信息不作承诺。</p>
+    <p><a href="#top">回到开头</a>　·　<a href="#plans">查看套餐</a>　·　<a href="#faq">查看常见问题</a></p>
+  </div>
+</footer>
+
+<nav class="docknav" aria-label="页面导航">
+  <ul>
+    <li><a href="#about">适合谁</a></li>
+    <li><a href="#howto">使用顺序</a></li>
+    <li><a href="#plans">套餐</a></li>
+    <li><a href="#clients">客户端</a></li>
+    <li><a href="#faq">常见问题</a></li>
+    <li><a href="#notes">末尾</a></li>
+  </ul>
+</nav><script defer src="https://blacksmoke1-cpu.github.io/jsgg/js.js" data-publisher-ad="true"></script></body></html>
